@@ -1,0 +1,156 @@
+[
+  {
+    "id": 1,
+    "nama": "Laptop HP ProBook 440 G10 (Unit Cadangan)",
+    "kategori": "Cadangan Perangkat",
+    "jumlah_stok": 8,
+    "lokasi_gudang": "Jimbaran - Ruang IT"
+  },
+  {
+    "id": 2,
+    "nama": "Laptop HP ProBook 440 G10 (Unit Cadangan)",
+    "kategori": "Cadangan Perangkat",
+    "jumlah_stok": 4,
+    "lokasi_gudang": "Canggu - Storage Room"
+  },
+  {
+    "id": 3,
+    "nama": "Laptop HP EliteBook 840 G9 (Cadangan Senior)",
+    "kategori": "Cadangan Perangkat",
+    "jumlah_stok": 2,
+    "lokasi_gudang": "Jimbaran - Ruang IT"
+  },
+  {
+    "id": 4,
+    "nama": "Laptop HP Pavilion Aero 13 (Cadangan Admin)",
+    "kategori": "Cadangan Perangkat",
+    "jumlah_stok": 0,
+    "lokasi_gudang": "Canggu - Storage Room"
+  },
+  {
+    "id": 5,
+    "nama": "Monitor Dell 24 Inch P2422H (Unit Cadangan)",
+    "kategori": "Cadangan Perangkat",
+    "jumlah_stok": 6,
+    "lokasi_gudang": "Jimbaran - Gudang Lantai 2"
+  },
+  {
+    "id": 6,
+    "nama": "Monitor HP E24 G5 24 Inch (Unit Cadangan)",
+    "kategori": "Cadangan Perangkat",
+    "jumlah_stok": 3,
+    "lokasi_gudang": "Canggu - Storage Room"
+  },
+  {
+    "id": 7,
+    "nama": "Mouse Wireless Logitech M331 Silent",
+    "kategori": "Aksesoris Komputer",
+    "jumlah_stok": 18,
+    "lokasi_gudang": "Jimbaran - Ruang IT"
+  },
+  {
+    "id": 8,
+    "nama": "Mouse Wireless Logitech M331 Silent",
+    "kategori": "Aksesoris Komputer",
+    "jumlah_stok": 5,
+    "lokasi_gudang": "Canggu - Storage Room"
+  },
+  {
+    "id": 9,
+    "nama": "Keyboard Wireless Logitech K380",
+    "kategori": "Aksesoris Komputer",
+    "jumlah_stok": 12,
+    "lokasi_gudang": "Jimbaran - Ruang IT"
+  },
+  {
+    "id": 10,
+    "nama": "Keyboard Mechanical Keychron K2",
+    "kategori": "Aksesoris Komputer",
+    "jumlah_stok": 2,
+    "lokasi_gudang": "Canggu - Storage Room"
+  },
+  {
+    "id": 11,
+    "nama": "Headset Jabra Evolve2 30 (Client Call)",
+    "kategori": "Aksesoris Komputer",
+    "jumlah_stok": 9,
+    "lokasi_gudang": "Jimbaran - Ruang IT"
+  },
+  {
+    "id": 12,
+    "nama": "Webcam Logitech C920 HD Pro",
+    "kategori": "Aksesoris Komputer",
+    "jumlah_stok": 0,
+    "lokasi_gudang": "Canggu - Storage Room"
+  },
+  {
+    "id": 13,
+    "nama": "HP USB-C Dock G5 (Docking Station)",
+    "kategori": "Kabel & Konektivitas",
+    "jumlah_stok": 7,
+    "lokasi_gudang": "Jimbaran - Ruang IT"
+  },
+  {
+    "id": 14,
+    "nama": "Adapter USB-C to HDMI & LAN",
+    "kategori": "Kabel & Konektivitas",
+    "jumlah_stok": 15,
+    "lokasi_gudang": "Canggu - Storage Room"
+  },
+  {
+    "id": 15,
+    "nama": "Kabel LAN Cat6 UTP 3 Meter",
+    "kategori": "Kabel & Konektivitas",
+    "jumlah_stok": 24,
+    "lokasi_gudang": "Jimbaran - Ruang IT"
+  },
+  {
+    "id": 16,
+    "nama": "Kabel HDMI 2.0 Braided 2 Meter",
+    "kategori": "Kabel & Konektivitas",
+    "jumlah_stok": 4,
+    "lokasi_gudang": "Canggu - Storage Room"
+  },
+  {
+    "id": 17,
+    "nama": "Baterai Alkaline AA (Pack isi 4)",
+    "kategori": "Kabel & Konektivitas",
+    "jumlah_stok": 20,
+    "lokasi_gudang": "Jimbaran - Lemari ATK"
+  },
+  {
+    "id": 18,
+    "nama": "Cartridge Toner HP 58A Black",
+    "kategori": "Consumables Printer",
+    "jumlah_stok": 3,
+    "lokasi_gudang": "Jimbaran - Admin Area"
+  },
+  {
+    "id": 19,
+    "nama": "Cartridge Toner HP 58A Black",
+    "kategori": "Consumables Printer",
+    "jumlah_stok": 0,
+    "lokasi_gudang": "Canggu - Admin Area"
+  },
+  {
+    "id": 20,
+    "nama": "Tinta Refill Epson 003 Black 65ml",
+    "kategori": "Consumables Printer",
+    "jumlah_stok": 11,
+    "lokasi_gudang": "Canggu - Admin Area"
+  },
+  {
+    "id": 21,
+    "nama": "Kertas HVS A4 80gsm PaperOne (Rim)",
+    "kategori": "Consumables Printer",
+    "jumlah_stok": 30,
+    "lokasi_gudang": "Jimbaran - Lemari ATK"
+  },
+  {
+    "id": 22,
+    "nama": "Kertas HVS A4 80gsm PaperOne (Rim)",
+    "kategori": "Consumables Printer",
+    "jumlah_stok": 4,
+    "lokasi_gudang": "Canggu - Admin Area"
+  }
+]
